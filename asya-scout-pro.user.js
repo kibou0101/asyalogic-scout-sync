@@ -1,8 +1,8 @@
 // ==UserScript==
+// @name         Asyalogic Scout Pro | Maaş & Remove Mail
 // @updateURL    https://raw.githubusercontent.com/kibou0101/asyalogic-scout-sync/main/asya-scout-pro.user.js
 // @downloadURL  https://raw.githubusercontent.com/kibou0101/asyalogic-scout-sync/main/asya-scout-pro.user.js
 // @connect      raw.githubusercontent.com
-// @name         Asyalogic Scout Pro | Maaş & Remove Mail
 // @namespace    https://scout.asyalogic.org/
 // @version      3.9.2
 // @description  scout.asyalogic.org için Kategori 7 Maaş & İstatistik paneli ve tek tık Remove Mail taslağı.
